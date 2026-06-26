@@ -24,5 +24,5 @@ Si necesitas una solución rápida, segura y profesional, contáctame de inmedia
 *   💬 **WhatsApp Directo:**
 https://wa.me/573155769437?text=Hola,%20vi%20tu%20perfil%20en%20GitHub%20y%20necesito%20un%20desarrollador  *(Atención inmediata para proyectos urgentes)*
 *   📧 **Correo Electrónico:** gregorioramosoft@gmail.con
-*   📍 **Ubicación:** Colombia *(Disponibilidad para trabajar en zonas horarias de Latam y España.
+*   📍 **Ubicación:** Colombia. Disponibilidad para trabajar en zonas horarias de Latam y España.
 
